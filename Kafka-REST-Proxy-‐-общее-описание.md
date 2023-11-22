@@ -19,10 +19,10 @@
 При создании экземпляра клиента ему передаются все не обходимые настройки, главными из которых является адрес кластера Kafka и данные аутентификации.
 
 Полный список возможных параметров:
-* Общие параметры для всех типов клиентов: [ClientConfig]https://docs.confluent.io/platform/current/clients/confluent-kafka-dotnet/_site/api/Confluent.Kafka.ClientConfig.html
-* Параметры "Producer": [ProducerConfig]https://docs.confluent.io/platform/current/clients/confluent-kafka-dotnet/_site/api/Confluent.Kafka.ProducerConfig.html
-* Параметры "Consumer": [ConsumerConfig]https://docs.confluent.io/platform/current/clients/confluent-kafka-dotnet/_site/api/Confluent.Kafka.ConsumerConfig.html
-* Параметры "AdminClient": [AdminClientConfig]https://docs.confluent.io/platform/current/clients/confluent-kafka-dotnet/_site/api/Confluent.Kafka.AdminClientConfig.html
+* Общие параметры для всех типов клиентов: [ClientConfig](https://docs.confluent.io/platform/current/clients/confluent-kafka-dotnet/_site/api/Confluent.Kafka.ClientConfig.html)
+* Параметры "Producer": [ProducerConfig](https://docs.confluent.io/platform/current/clients/confluent-kafka-dotnet/_site/api/Confluent.Kafka.ProducerConfig.html)
+* Параметры "Consumer": [ConsumerConfig](https://docs.confluent.io/platform/current/clients/confluent-kafka-dotnet/_site/api/Confluent.Kafka.ConsumerConfig.html)
+* Параметры "AdminClient": [AdminClientConfig](https://docs.confluent.io/platform/current/clients/confluent-kafka-dotnet/_site/api/Confluent.Kafka.AdminClientConfig.html)
 
 ## Особенности отправки сообщений:
 Экземпляр "Producer" является потокобезопасным. Это означает, что один экземпляр может параллельно использоваться несколькими сеансами 1С. Это бывает полезно в сценариях многопоточной отправки сообщений: управляющий сеанс 1С создает экземпляр "Producer", передает параметры доступа к экземпляру произвольному количеству дочерних сеансов, и все они используют этот единственный экземпляр.
